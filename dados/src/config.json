@@ -1,0 +1,21 @@
+{
+  "nomedono": "YOS FÊNIX",
+  "numerodono": "553285076326",
+  "nomebot": "YOS FÊNIX",
+  "prefixo": "#",
+  "site_vex": "https://vexapi.com.br",
+  "apikey_vex": "SUAKEY",
+  "lidowner": "278696501993618@lid",
+  "github_ofc": "YOS FÊNIX",
+  "autor": "YOS FÊNIX",
+  "repositorio": "YOS FÊNIX",
+  "WA_WEB_VERSION": {
+    "aviso": "Não mexa aqui, pode afetar o funcionamento do BOT.",
+    "value": [
+      2,
+      3000,
+      1034740716
+    ]
+  },
+  "globalMode": true
+}
